@@ -1,6 +1,7 @@
 import nltk
-nltk.download('punkt')
-nltk.download('punkt_tab')
+
+nltk.download("punkt", quiet=True)
+nltk.download("punkt_tab", quiet=True)
 
 import streamlit as st
 from PyPDF2 import PdfReader
